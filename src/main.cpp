@@ -9,7 +9,7 @@
 #include <ILI9341_t3n.h>
 #include <ili9341_t3n_font_Arial.h>
 
-//#define DEBUG
+#define DEBUG
 
 //
 // IL9341 is WIRED TO SPI0
@@ -28,10 +28,11 @@ constexpr uint8_t PIN_TOUCH_CS0 = 255; // optional, set this only if the touchsc
 // AU IS WIRED TO SPI1
 //
 // The AU uses the following pins on the Br :
-//    • cs = A2->Teensy pin 0(yellow)
-//    • sck = A5 → Teensy pin 27(orange)
-//    • miso = A9->Teensy pin 1(red)
-//    • mosi = A6->Teensy pin 26(brown)
+//    • cs = A2->Teensy pin 0(CS1)(yellow)
+//    • sck = A5 → Teensy pin 27(SCK1)(orange)
+//    • miso = A9->Teensy pin 1(MISO1)(purple)
+//    • mosi = A6->Teensy pin 26(MOSI1)(brown)
+//    • data_rdy = A8->Teensy pin 5(IN2)(black)
 //    • GND->Teensy GND(green)
 
 constexpr uint8_t PIN_SCK1 = 27;
