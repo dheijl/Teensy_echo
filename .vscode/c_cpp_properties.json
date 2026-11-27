@@ -228,7 +228,7 @@
                 "ARDUINO_TEENSY41",
                 "USB_SERIAL",
                 "ARDUINO=10805",
-                "TEENSYDUINO=159",
+                "TEENSYDUINO=162",
                 "CORE_TEENSY",
                 "F_CPU=600000000",
                 "LAYOUT_US_ENGLISH",
